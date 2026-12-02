@@ -54,7 +54,7 @@ sudo bash packaging/uninstall.sh
 
 ## Bundle contents
 
-- `Custom13R3/1.0.0.7/alienware-13r3-oled-profile.json`: validated,
+- `Custom13R3/alienware-13r3-oled-profile.json`: validated,
   machine-independent panel calibration.
 - `tools/`: brightness setter, KDE bridge, and validators required by the
   setter's imports.
