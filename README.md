@@ -1,10 +1,12 @@
 # Alienware 13 R3 OLED brightness bridge — v1.0.0
 
 Control brightness for 13 R3 OLED under Linux. Tested panel model: JJT6C_133KL05 (CW 49, 2015).
-Provides a virtual KDE backlight device and a guarded userspace bridge to the validated OLED brightness transaction. The DKMS module only registers the virtual backlight; the userspace setter owns all DisplayPort AUX access.
+Though my panel always had some visible banding in some scenarios, I still don't see noticeable burn-in on the display, therefore my goal of prolonging the lifetime of the panel (and my eyes), 
 
-This is not a standalone kernel panel driver or an i915 patch. 
-Washed-out appearance between 0-10% though in Windows it is similar.
+Provides a virtual KDE backlight device and a guarded userspace bridge to apply validated OLED brightness transactions.
+The DKMS module only registers the virtual backlight; the userspace setter owns all DisplayPort AUX access.
+
+Washed-out appearance between 0-10%, though in Windows it is similar. Use at your own risk!
 
 ## Requirements
 
