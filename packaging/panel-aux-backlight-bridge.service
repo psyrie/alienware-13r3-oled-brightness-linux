@@ -1,0 +1,22 @@
+[Unit]
+Description=Alienware 13 R3 OLED backlight bridge
+After=systemd-modules-load.service
+ConditionPathExists=/sys/class/backlight/alienware13r3_oled_aux/brightness
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/usr/bin/python3 /usr/local/lib/panel-aux-brightness/panel_aux_backlight_bridge.py
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+# KScreen must run as the desktop user through runuser.
+AmbientCapabilities=CAP_SETUID CAP_SETGID
+ProtectSystem=full
+ProtectHome=read-only
+PrivateTmp=yes
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

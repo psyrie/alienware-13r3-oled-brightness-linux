@@ -1,0 +1,5 @@
+#!/bin/sh
+
+exec /usr/bin/python3 \
+    /usr/local/lib/panel-aux-brightness/panel_aux_brightness.py "$@"
+Sa
